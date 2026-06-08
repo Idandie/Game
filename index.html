@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Master - Incremental Clicker Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Click Master</h1>
+        <p class="subtitle">The Ultimate Clicking Experience</p>
+        
+        <div class="game-area">
+            <div class="stats">
+                <div class="stat-box">
+                    <h2>Clicks</h2>
+                    <p id="clickCount" class="big-number">0</p>
+                </div>
+                <div class="stat-box">
+                    <h2>Clicks Per Second</h2>
+                    <p id="cpsCount" class="big-number">0</p>
+                </div>
+            </div>
+            
+            <button id="clickButton" class="click-button">CLICK ME!</button>
+            
+            <div class="upgrades-section">
+                <h2>Upgrades</h2>
+                <div class="upgrades-grid">
+                    <div class="upgrade" id="upgrade1">
+                        <h3>Double Click</h3>
+                        <p>Each click counts as 2</p>
+                        <p class="cost">Cost: <span id="cost1">10</span> clicks</p>
+                        <button onclick="buyUpgrade(1)">Buy</button>
+                    </div>
+                    
+                    <div class="upgrade" id="upgrade2">
+                        <h3>Auto Clicker</h3>
+                        <p>+1 click per second</p>
+                        <p class="cost">Cost: <span id="cost2">50</span> clicks</p>
+                        <button onclick="buyUpgrade(2)">Buy</button>
+                    </div>
+                    
+                    <div class="upgrade" id="upgrade3">
+                        <h3>Triple Power</h3>
+                        <p>Each click counts as 3</p>
+                        <p class="cost">Cost: <span id="cost3">100</span> clicks</p>
+                        <button onclick="buyUpgrade(3)">Buy</button>
+                    </div>
+                    
+                    <div class="upgrade" id="upgrade4">
+                        <h3>Super Bot</h3>
+                        <p>+5 clicks per second</p>
+                        <p class="cost">Cost: <span id="cost4">200</span> clicks</p>
+                        <button onclick="buyUpgrade(4)">Buy</button>
+                    </div>
+                    
+                    <div class="upgrade" id="upgrade5">
+                        <h3>Mega Power</h3>
+                        <p>Each click counts as 5</p>
+                        <p class="cost">Cost: <span id="cost5">500</span> clicks</p>
+                        <button onclick="buyUpgrade(5)">Buy</button>
+                    </div>
+                    
+                    <div class="upgrade" id="upgrade6">
+                        <h3>Bot Army</h3>
+                        <p>+20 clicks per second</p>
+                        <p class="cost">Cost: <span id="cost6">1000</span> clicks</p>
+                        <button onclick="buyUpgrade(6)">Buy</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="achievements-section">
+                <h2>Achievements</h2>
+                <div class="achievements-grid">
+                    <div class="achievement" id="ach1">
+                        <p>🏆 First Click</p>
+                        <small>1 total click</small>
+                    </div>
+                    <div class="achievement" id="ach2">
+                        <p>⭐ Century Club</p>
+                        <small>100 total clicks</small>
+                    </div>
+                    <div class="achievement" id="ach3">
+                        <p>💎 Millionaire</p>
+                        <small>1,000 total clicks</small>
+                    </div>
+                    <div class="achievement" id="ach4">
+                        <p>🚀 Billionaire</p>
+                        <small>1,000,000 total clicks</small>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="resetButton" class="reset-button">Reset Game</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
